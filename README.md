@@ -37,4 +37,4 @@ TarnakLua-Roblox/
 └── README.md
 ```
 
-**Yapan:** [Tarık Eler](https://github.com/TARIKELER-TARNAK)
+**Yapan:** [Tarık Eler](https://github.com/tarikelertarnak)
